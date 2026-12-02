@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenithRun - Reset Password</title>
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="otp.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <!-- Left Side: Security Banner Image -->
+            <div class="auth-image-side forgot-image">
+                <div class="auth-image-overlay">
+                    <div class="brand-tag">
+                        <a href="index.html" class="motto-logo">ZenithRun</a>
+                    </div>
+                    <div class="auth-banner-text">
+                        <h2>Secure Recovery 🔒</h2>
+                        <p>Don't worry, we've got you covered. Follow the quick steps to regain secure access to your account.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Multi-Step Form Container -->
+            <div class="auth-form-side">
+
+                <!-- STEP 1: Enter Email -->
+                <div id="step-email" class="form-step active">
+                    <div class="form-header">
+                        <h2>Forgot Password?</h2>
+                        <p>Enter your registered email address and we'll send you a verification code.</p>
+                    </div>
+
+                    <form class="auth-form" id="emailForm">
+                        <div class="input-group">
+                            <label for="forgotEmail">Email Address<span>*</span></label>
+                            <div class="input-field">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="forgotEmail" placeholder="Enter Your Email" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="sendCodeBtn">Send Code</button>
+
+                        <p class="auth-switch-text" style="margin-top: 1.5rem;">
+                            Remembered your password? <a href="login.html">Log In</a>
+                        </p>
+
+                        <div style="margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid rgba(30, 41, 59, 0.7); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; font-size: 0.78rem; color: #94a3b8;">
+                            <a href="tel:+2347240392354" style="color: inherit; text-decoration: none;"><i class="fas fa-phone" style="color: #22d3ee; margin-right: 5px;"></i>+234 724 039 2354</a>
+                            <a href="about-us.html#contact" style="color: #22d3ee; text-decoration: none;"><i class="fas fa-headset" style="margin-right: 4px;"></i>Contact Support</a>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- STEP 2: Enter OTP Code -->
+                <div id="step-otp" class="form-step">
+                    <div class="form-header">
+                        <h2>Enter Verification Code</h2>
+                        <p>We've dispatched a code. Check your email or server console for the 6-digit OTP code.</p>
+                    </div>
+
+                    <form class="auth-form" id="otpForm">
+                        <div class="input-group">
+                            <label for="otpCode">Verification Code<span>*</span></label>
+                            <div class="input-field">
+                                <i class="fas fa-shield-alt"></i>
+                                <input type="text" id="otpCode" placeholder="Enter 6-digit code" maxlength="6" inputmode="numeric" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Verify Code</button>
+
+                        <div class="auth-switch-text" style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                            <a href="#" id="backToEmailLink"><i class="fas fa-arrow-left"></i> Back</a>
+                            <a href="#" id="resendBtn" class="resend-link">Resend Code</a>
+                        </div>
+
+                        <div style="margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid rgba(30, 41, 59, 0.7); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; font-size: 0.78rem; color: #94a3b8;">
+                            <a href="tel:+2347240392354" style="color: inherit; text-decoration: none;"><i class="fas fa-phone" style="color: #22d3ee; margin-right: 5px;"></i>+234 724 039 2354</a>
+                            <a href="about-us.html#contact" style="color: #22d3ee; text-decoration: none;"><i class="fas fa-headset" style="margin-right: 4px;"></i>Contact Support</a>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- STEP 3: Enter New Password -->
+                <div id="step-new-password" class="form-step">
+                    <div class="form-header">
+                        <h2>Set New Password</h2>
+                        <p>Your identity has been verified. Create a strong new password.</p>
+                    </div>
+
+                    <form class="auth-form" id="resetForm">
+                        <div class="input-group">
+                            <label for="newPassword">New Password<span>*</span></label>
+                            <div class="input-field">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="newPassword" placeholder="Enter new password" minlength="6" required>
+                                <i class="fas fa-eye toggle-password" id="toggleNewPass" role="button" tabindex="0" aria-label="Toggle new password visibility" style="cursor: pointer;"></i>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="confirmPassword">Confirm Password<span>*</span></label>
+                            <div class="input-field">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="confirmPassword" placeholder="Confirm new password" minlength="6" required>
+                                <i class="fas fa-eye toggle-password" id="toggleConfirmPass" role="button" tabindex="0" aria-label="Toggle confirm password visibility" style="cursor: pointer;"></i>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="resetSubmitBtn">Reset Password</button>
+
+                        <div style="margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid rgba(30, 41, 59, 0.7); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; font-size: 0.78rem; color: #94a3b8;">
+                            <a href="login.html" style="color: inherit; text-decoration: none;">Back to Log In</a>
+                            <a href="about-us.html#contact" style="color: #22d3ee; text-decoration: none;"><i class="fas fa-headset" style="margin-right: 4px;"></i>Contact Support</a>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Handling API & UI Interactions -->
+    <script>
+        (function () {
+            const API_BASE = 'https://zenithrun-backend.onrender.com';
+
+            let recoveryEmail = "";
+            let recoveryOtp = "";
+
+            function switchStep(stepId) {
+                document.querySelectorAll('.form-step').forEach(step => {
+                    step.classList.remove('active');
+                });
+                const target = document.getElementById(stepId);
+                if (target) {
+                    target.classList.add('active');
+                }
+            }
+
+            document.getElementById('backToEmailLink').addEventListener('click', (e) => {
+                e.preventDefault();
+                switchStep('step-email');
+            });
+
+            // 1. STEP 1: Request OTP
+            const emailForm = document.getElementById('emailForm');
+            const sendCodeBtn = document.getElementById('sendCodeBtn');
+
+            emailForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const email = document.getElementById('forgotEmail').value.trim();
+
+                if (!email) {
+                    alert("Please enter your email address.");
+                    return;
+                }
+
+                sendCodeBtn.disabled = true;
+                const origLabel = sendCodeBtn.textContent;
+                sendCodeBtn.textContent = "Sending...";
+
+                try {
+                    const res = await fetch(API_BASE + '/api/auth/forgot-password', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ email })
+                    });
+
+                    const data = await res.json();
+
+                    if (res.ok) {
+                        recoveryEmail = email;
+                        alert(data.message || "OTP sent successfully! Check your email or server console.");
+                        switchStep('step-otp');
+                    } else {
+                        alert(data.message || data.error || "Email not found!");
+                    }
+                } catch (err) {
+                    alert("Connection failed! Make sure your server is running or contact +234 724 039 2354.");
+                } finally {
+                    sendCodeBtn.disabled = false;
+                    sendCodeBtn.textContent = origLabel;
+                }
+            });
+
+            // 2. STEP 2: Capture OTP Locally
+            document.getElementById('otpForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const otp = document.getElementById('otpCode').value.trim();
+
+                if (otp.length !== 6) {
+                    alert("Please enter a valid 6-digit code.");
+                    return;
+                }
+
+                recoveryOtp = otp;
+                alert("Code accepted! Now set your new password.");
+                switchStep('step-new-password');
+            });
+
+            // 3. STEP 3: Reset Password
+            const resetForm = document.getElementById('resetForm');
+            const resetSubmitBtn = document.getElementById('resetSubmitBtn');
+
+            resetForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const newPassword = document.getElementById('newPassword').value;
+                const confirmPassword = document.getElementById('confirmPassword').value;
+
+                if (newPassword !== confirmPassword) {
+                    alert("Passwords do not match!");
+                    return;
+                }
+
+                resetSubmitBtn.disabled = true;
+                const origResetText = resetSubmitBtn.textContent;
+                resetSubmitBtn.textContent = "Resetting...";
+
+                try {
+                    const res = await fetch(API_BASE + '/api/auth/reset-password', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            email: recoveryEmail,
+                            otp: recoveryOtp,
+                            newPassword: newPassword
+                        })
+                    });
+
+                    const data = await res.json();
+
+                    if (res.ok) {
+                        alert("Password successfully reset! Redirecting to login...");
+                        setTimeout(() => {
+                            window.location.href = 'login.html';
+                        }, 1200);
+                    } else {
+                        alert(data.message || data.error || "Failed to reset password.");
+                    }
+                } catch (err) {
+                    alert("Connection error while resetting password. Contact +234 724 039 2354 for help.");
+                } finally {
+                    resetSubmitBtn.disabled = false;
+                    resetSubmitBtn.textContent = origResetText;
+                }
+            });
+
+            // Resend Code Handler
+            document.getElementById('resendBtn').addEventListener('click', async (e) => {
+                e.preventDefault();
+                if (!recoveryEmail) {
+                    alert("Please enter your email in Step 1 first.");
+                    switchStep('step-email');
+                    return;
+                }
+
+                try {
+                    const res = await fetch(API_BASE + '/api/auth/forgot-password', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ email: recoveryEmail })
+                    });
+                    const data = await res.json();
+                    if (res.ok) {
+                        alert(data.message || "A new code has been generated! Check your email or server console.");
+                    } else {
+                        alert(data.message || data.error || "Failed to resend code.");
+                    }
+                } catch (err) {
+                    alert("Connection error while resending code.");
+                }
+            });
+
+            // Password Visibility Toggles
+            function bindToggle(toggleId, inputId) {
+                const toggleEl = document.getElementById(toggleId);
+                const inputEl = document.getElementById(inputId);
+
+                function toggle() {
+                    const isPassword = inputEl.type === 'password';
+                    inputEl.type = isPassword ? 'text' : 'password';
+                    toggleEl.classList.toggle('fa-eye');
+                    toggleEl.classList.toggle('fa-eye-slash');
+                }
+
+                toggleEl.addEventListener('click', toggle);
+                toggleEl.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        toggle();
+                    }
+                });
+            }
+
+            bindToggle('toggleNewPass', 'newPassword');
+            bindToggle('toggleConfirmPass', 'confirmPassword');
+        })();
+    </script>
+
+</body>
+</html>

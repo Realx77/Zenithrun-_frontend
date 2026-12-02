@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | ZenithRun Logistics</title>
+
+    <!-- Link to index.css -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- FontAwesome 6.5.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        /* Mobile Menu Navigation Display */
+        .mobile-menu-toggle {
+            display: none !important;
+        }
+
+        @media (max-width: 850px) {
+            .mobile-menu-toggle {
+                display: block !important;
+            }
+        }
+
+        /* Page Banner */
+        .legal-banner {
+            padding: 150px 2rem 40px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(34, 211, 238, 0.05) 0%, rgba(2, 6, 23, 0) 100%);
+            border-bottom: 1px solid var(--border-color, #1e293b);
+        }
+
+        .legal-banner h1 {
+            font-size: 3rem;
+            margin-bottom: 0.8rem;
+            color: var(--cyan-glow, #22d3ee);
+        }
+
+        .legal-banner p {
+            color: var(--text-muted, #94a3b8);
+            font-size: 0.95rem;
+        }
+
+        /* Container Layout */
+        .legal-container {
+            max-width: 1000px;
+            margin: 3rem auto 6rem;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 3rem;
+        }
+
+        /* Sticky Table of Contents */
+        .toc-sidebar {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+            background: rgba(2, 6, 23, 0.6);
+            border: 1px solid var(--border-color, #1e293b);
+            border-radius: 12px;
+            padding: 1.5rem;
+        }
+
+        .toc-sidebar h4 {
+            color: var(--text-main, #f8fafc);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color, #1e293b);
+            padding-bottom: 0.5rem;
+        }
+
+        .toc-sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .toc-sidebar li {
+            margin-bottom: 0.75rem;
+        }
+
+        .toc-sidebar a {
+            color: var(--text-muted, #94a3b8);
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: color 0.2s ease;
+            display: block;
+        }
+
+        .toc-sidebar a:hover {
+            color: var(--cyan-glow, #22d3ee);
+        }
+
+        /* Document Article Body */
+        .legal-body {
+            background: rgba(2, 6, 23, 0.4);
+            border: 1px solid var(--border-color, #1e293b);
+            border-radius: 16px;
+            padding: 3rem;
+        }
+
+        .legal-section {
+            margin-bottom: 3rem;
+            scroll-margin-top: 100px;
+        }
+
+        .legal-section h2 {
+            color: var(--text-main, #f8fafc);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid var(--border-color, #1e293b);
+        }
+
+        .legal-section h3 {
+            color: var(--cyan-glow, #22d3ee);
+            font-size: 1.05rem;
+            margin: 1.5rem 0 0.5rem;
+        }
+
+        .legal-section p, .legal-section li {
+            color: var(--text-muted, #94a3b8);
+            line-height: 1.8;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .legal-section ul, .legal-section ol {
+            margin-left: 1.25rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .legal-section strong {
+            color: var(--text-main, #f8fafc);
+        }
+
+        .legal-section a {
+            color: var(--cyan-glow, #22d3ee);
+            text-decoration: none;
+        }
+
+        .legal-section a:hover {
+            text-decoration: underline;
+        }
+
+        .callout-box {
+            background: rgba(34, 211, 238, 0.05);
+            border-left: 3px solid var(--cyan-glow, #22d3ee);
+            padding: 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1.5rem 0;
+        }
+
+        .callout-box p {
+            margin: 0;
+            color: var(--text-main, #f8fafc);
+        }
+
+        /* Mobile Layout */
+        @media (max-width: 850px) {
+            .legal-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 0 1rem;
+            }
+
+            .toc-sidebar {
+                display: none;
+            }
+
+            .legal-body {
+                padding: 1.5rem;
+            }
+
+            .legal-banner {
+                padding: 120px 1rem 30px;
+            }
+
+            .legal-banner h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ZenithRun</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="service.html">Services</a>
+                <a href="about-us.html">About</a>
+                <a href="coverage.html">Coverage</a>
+                <a href="tracking.html">Track Order</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="login-link">Login</a>
+                <a href="booking.html" class="btn-primary">Get Started</a>
+            </div>
+            <i class="fa-solid fa-bars mobile-menu-toggle"></i>
+        </div>
+    </nav>
+
+    <!-- Header Banner -->
+    <header class="legal-banner">
+        <h1>Privacy Policy</h1>
+        <p><strong>Last Updated:</strong> December 2, 2026 &nbsp;|&nbsp; <strong>Effective Date:</strong> December 2, 2026</p>
+    </header>
+
+    <!-- Main Section -->
+    <div class="legal-container">
+
+        <!-- Table of Contents Sidebar -->
+        <aside class="toc-sidebar">
+            <h4>Contents</h4>
+            <ul>
+                <li><a href="#section-1">1. Introduction &amp; Scope</a></li>
+                <li><a href="#section-2">2. Information We Collect</a></li>
+                <li><a href="#section-3">3. How We Collect Data</a></li>
+                <li><a href="#section-4">4. Use of Personal Data</a></li>
+                <li><a href="#section-5">5. Location Data &amp; Tracking</a></li>
+                <li><a href="#section-6">6. Sharing &amp; Disclosures</a></li>
+                <li><a href="#section-7">7. Cookies &amp; Analytics</a></li>
+                <li><a href="#section-8">8. Storage &amp; Security</a></li>
+                <li><a href="#section-9">9. Data Retention Policy</a></li>
+                <li><a href="#section-10">10. Your Privacy Rights</a></li>
+                <li><a href="#section-11">11. Third-Party Links</a></li>
+                <li><a href="#section-12">12. Children's Privacy</a></li>
+                <li><a href="#section-13">13. Policy Updates</a></li>
+                <li><a href="#section-14">14. Contact Us</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Document Body -->
+        <main class="legal-body">
+
+            <div class="callout-box">
+                <p><strong>Summary:</strong> This Privacy Policy describes how ZenithRun Logistics (developed by X Zenith) handles your personal information when you use our delivery services, website, booking flow, tracking lookup, or interact with our dispatch network.</p>
+            </div>
+
+            <section id="section-1" class="legal-section">
+                <h2>1. Introduction &amp; Scope</h2>
+                <p>ZenithRun Logistics ("ZenithRun," "we," "us," or "our"), developed by X Zenith, operates a logistics, errand coordination, and shipment tracking platform headquartered in Enugu State with extensions in Umuahia and UNN. This Privacy Policy applies to all users of our services, including individual senders, parcel recipients, commercial merchant accounts, site visitors, and dispatch partners.</p>
+                <p>By accessing our website, booking a delivery run, utilizing our tracking interface, or registering an account, you acknowledge that you have read and understood the data practices described in this document.</p>
+            </section>
+
+            <section id="section-2" class="legal-section">
+                <h2>2. Information We Collect</h2>
+                <p>To provide reliable logistics services, check shipment status, and maintain platform security, we collect several categories of information:</p>
+
+                <h3>A. Personal Information Provided Directly</h3>
+                <ul>
+                    <li><strong>Account &amp; Contact Data:</strong> Name, phone number, email address, physical address, and account credentials.</li>
+                    <li><strong>Dispatch Details:</strong> Sender name and address, recipient name, delivery destination, phone contact numbers, item or errand notes, and tracking reference IDs.</li>
+                    <li><strong>Payment &amp; Order Records:</strong> Transaction histories, agreed dispatch fees, billing records, and payment confirmations.</li>
+                    <li><strong>Support Communications:</strong> Inquiries, WhatsApp booking messages, contact form submissions, feedback, and support interactions.</li>
+                </ul>
+
+                <h3>B. Information Collected Automatically</h3>
+                <ul>
+                    <li><strong>Device &amp; Network Data:</strong> IP address, device type, browser model, operating system, network connection type, and basic session identifiers.</li>
+                    <li><strong>Usage Telemetry:</strong> Pages viewed, tracking lookups, button interactions, referral URLs, and error/performance logs.</li>
+                </ul>
+            </section>
+
+            <section id="section-3" class="legal-section">
+                <h2>3. How We Collect Data</h2>
+                <p>We gather data through three main mechanisms:</p>
+                <ol>
+                    <li><strong>Direct Input:</strong> Form submissions when requesting a delivery or errand run, creating or signing into an account, or sending a support message.</li>
+                    <li><strong>Automated Systems:</strong> Web server logs, browser session storage/cookies, and local browser state.</li>
+                    <li><strong>Logistics Operations:</strong> Status updates and checkpoint records logged during order assignment, pickup, transit, and delivery confirmation.</li>
+                </ol>
+            </section>
+
+            <section id="section-4" class="legal-section">
+                <h2>4. Use of Personal Data</h2>
+                <p>We process personal data for service delivery, legitimate operational needs, and legal compliance. Specific operational uses include:</p>
+                <ul>
+                    <li>Scheduling dispatch riders and executing pickup, errand, and delivery requests.</li>
+                    <li>Generating tracking references and status checkpoints for senders and recipients.</li>
+                    <li>Communicating order updates, rider coordination messages, and customer support responses.</li>
+                    <li>Verifying accounts and preventing fraudulent or unauthorized bookings.</li>
+                    <li>Improving route planning, dispatch coordination, and hub coverage across our network.</li>
+                    <li>Complying with applicable statutory, tax, and regulatory requirements.</li>
+                </ul>
+            </section>
+
+            <section id="section-5" class="legal-section">
+                <h2>5. Location Data &amp; Tracking</h2>
+                <p>Location and route information support core dispatch and tracking features:</p>
+                <ul>
+                    <li><strong>Dispatch Routing:</strong> Pickup and drop-off locations are used to coordinate riders, plan routes, and determine delivery terms.</li>
+                    <li><strong>Shipment Status Tracking:</strong> Route checkpoint and status updates show where an order is in its delivery stages.</li>
+                    <li><strong>Recipient Details:</strong> Drop-off addresses and contact details are shared with assigned dispatch personnel solely to complete active runs.</li>
+                </ul>
+            </section>
+
+            <section id="section-6" class="legal-section">
+                <h2>6. Sharing &amp; Disclosures</h2>
+                <p>We do not sell, rent, or trade your personal information to third-party advertisers. Information is shared only when necessary:</p>
+                <ul>
+                    <li><strong>Dispatch Personnel:</strong> Assigned riders receive pickup/drop-off details and contact information needed to complete your active run.</li>
+                    <li><strong>Service &amp; Communication Infrastructure:</strong> Data may pass through hosting, database, messaging (such as WhatsApp handoffs), and payment providers supporting our operations.</li>
+                    <li><strong>Legal &amp; Regulatory Requests:</strong> We may disclose information when required by law, lawful court order, or regulatory authority, or to protect safety and prevent fraud.</li>
+                </ul>
+            </section>
+
+            <section id="section-7" class="legal-section">
+                <h2>7. Cookies &amp; Analytics</h2>
+                <p>ZenithRun uses essential cookies, local/session storage, and tokens to maintain session state, support login/account flows, and keep form inputs or tracking lookups working smoothly.</p>
+                <p>You can manage or block cookies in your browser settings, though disabling certain storage features may affect account sessions or form convenience.</p>
+            </section>
+
+            <section id="section-8" class="legal-section">
+                <h2>8. Storage &amp; Security</h2>
+                <p>We apply technical and organizational safeguards—such as encrypted transport (HTTPS/TLS), access controls, and restricted administrative access—to protect personal data against unauthorized access, alteration, or loss.</p>
+                <p>No internet transmission or storage system can guarantee absolute security, so we encourage users to protect their account credentials and verification codes.</p>
+            </section>
+
+            <section id="section-9" class="legal-section">
+                <h2>9. Data Retention Policy</h2>
+                <p>We keep personal data only as long as needed to complete deliveries, support customer inquiries, maintain order records, and meet legal or accounting obligations.</p>
+                <p>Once retention periods end or records are no longer needed for active operations, data is securely deleted, archived, or anonymized.</p>
+            </section>
+
+            <section id="section-10" class="legal-section">
+                <h2>10. Your Privacy Rights</h2>
+                <p>Under applicable data protection laws (including the Nigeria Data Protection Act), you have rights regarding your personal data:</p>
+                <ul>
+                    <li><strong>Access &amp; Correction:</strong> Request access to your personal information or ask us to correct inaccurate details.</li>
+                    <li><strong>Deletion:</strong> Request deletion of your account or personal records, subject to active order obligations or legal retention rules.</li>
+                    <li><strong>Objection or Restriction:</strong> Raise concerns or object to certain non-essential processing where applicable.</li>
+                </ul>
+            </section>
+
+            <section id="section-11" class="legal-section">
+                <h2>11. Third-Party Links</h2>
+                <p>Our website or messages may link to external websites or apps (such as WhatsApp or payment/map services). ZenithRun is not responsible for the privacy practices or content of third-party platforms.</p>
+            </section>
+
+            <section id="section-12" class="legal-section">
+                <h2>12. Children's Privacy</h2>
+                <p>ZenithRun is intended for general logistics and adult users. We do not knowingly collect personal data from children under 18 without appropriate parent or guardian consent where required.</p>
+            </section>
+
+            <section id="section-13" class="legal-section">
+                <h2>13. Policy Updates</h2>
+                <p>We may update this Privacy Policy periodically to reflect changes to our services, operations, or legal requirements. When we do, we will update the "Last Updated" date at the top of this page.</p>
+            </section>
+
+            <section id="section-14" class="legal-section">
+                <h2>14. Contact Us</h2>
+                <p>For questions about this Privacy Policy or requests involving your personal information, reach our support team:</p>
+                <ul>
+                    <li><strong>Phone / Dispatch Line:</strong> <a href="tel:+2347240392354">+234 724 039 2354</a></li>
+                    <li><strong>Email:</strong> <a href="mailto:creativemindeex@gmail.com">creativemindeex@gmail.com</a></li>
+                    <li><strong>Contact Page:</strong> <a href="about-us.html#contact">ZenithRun Contact &amp; Support</a></li>
+                    <li><strong>Headquarters &amp; Extensions:</strong> Enugu State (HQ) · Umuahia &amp; UNN Extensions, Nigeria</li>
+                </ul>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ZenithRun</a>
+                <p>Moving what matters, when it matters.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about-us.html">About Us</a>
+                <a href="service.html">Services</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-condition.html">Terms of Service</a>
+                <a href="about-us.html#contact">Contact</a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 ZenithRun Logistics. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const API_BASE = 'https://zenithrun-backend.onrender.com';
+
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coverage &amp; Hubs - ZenithRun</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="coverage.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ZenithRun</a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="service.html">Services</a>
+                <a href="about-us.html">About</a>
+                <a href="coverage.html" class="active">Coverage</a>
+                <a href="tracking.html">Track Order</a>
+                <a href="login.html" class="mobile-only">Login</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="login.html" class="login-text">Login</a>
+                <a href="booking.html" class="btn-primary">Book a Run</a>
+            </div>
+
+            <div class="hamburger" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-simple animate-on-scroll">
+        <div class="badge"><span class="pulse-dot"></span> Reliable Dispatch Network</div>
+        <h1>Where We Operate</h1>
+        <p>Simple, reliable delivery routes anchored by our headquarters in Enugu State with active extensions in Umuahia and UNN, connecting your packages across key destinations in Nigeria.</p>
+    </header>
+
+    <!-- Visual Interactive Map (High Aesthetics) -->
+    <section class="map-section animate-on-scroll">
+        <div class="section-title">
+            <span class="section-tag">OPERATIONAL GRID</span>
+            <h2>Our Active Dispatch Routes</h2>
+            <p>Hover or tap on any glowing node to view hub details.</p>
+        </div>
+
+        <div class="map-container">
+            <div class="map-grid-bg"></div>
+
+            <!-- Animated SVG Connecting Lines -->
+            <svg class="network-lines" viewBox="0 0 1000 600" preserveAspectRatio="none">
+                <!-- Enugu HQ to UNN Extension -->
+                <path class="route-line" d="M 630,348 Q 625,315 620,285" />
+                <!-- Enugu HQ to Umuahia Extension -->
+                <path class="route-line" d="M 630,348 Q 615,400 600,450" />
+                <!-- Umuahia to Lodu -->
+                <path class="route-line" d="M 600,450 Q 590,435 580,420" />
+                <!-- Umuahia to Port Harcourt -->
+                <path class="route-line" d="M 600,450 Q 550,480 500,516" />
+                <!-- Umuahia to Lagos -->
+                <path class="route-line" d="M 600,450 Q 400,400 200,480" />
+                <!-- Enugu to Abuja -->
+                <path class="route-line" d="M 630,348 Q 550,300 480,246" />
+            </svg>
+
+            <!-- Map Hub Nodes -->
+            <div class="hub-node hq" style="top: 58%; left: 63%;">
+                <div class="node-dot"></div>
+                <div class="node-label">Enugu State HQ</div>
+            </div>
+
+            <div class="hub-node" style="top: 48%; left: 62%;">
+                <div class="node-dot"></div>
+                <div class="node-label">UNN Extension</div>
+            </div>
+
+            <div class="hub-node" style="top: 75%; left: 60%;">
+                <div class="node-dot"></div>
+                <div class="node-label">Umuahia Extension</div>
+            </div>
+
+            <div class="hub-node" style="top: 70%; left: 58%;">
+                <div class="node-dot"></div>
+                <div class="node-label">Lodu Extension</div>
+            </div>
+
+            <div class="hub-node" style="top: 86%; left: 50%;">
+                <div class="node-dot"></div>
+                <div class="node-label">Port Harcourt</div>
+            </div>
+
+            <div class="hub-node" style="top: 80%; left: 20%;">
+                <div class="node-dot"></div>
+                <div class="node-label">Lagos Waybills</div>
+            </div>
+
+            <div class="hub-node" style="top: 41%; left: 48%;">
+                <div class="node-dot"></div>
+                <div class="node-label">Abuja Hub</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Physical Offices & Hub Addresses -->
+    <section class="offices-section animate-on-scroll">
+        <div class="section-title">
+            <span class="section-tag">OUR LOCATIONS</span>
+            <h2>Physical Stations &amp; Offices</h2>
+            <p>Drop off parcels or meet our dispatch team at our headquarters or extensions.</p>
+        </div>
+
+        <div class="offices-grid">
+            <!-- Main HQ -->
+            <div class="office-card hq-border">
+                <div class="card-tag">Headquarters</div>
+                <h3>Enugu State HQ</h3>
+                <p class="address"><i class="fas fa-location-dot"></i> No. 14 Ogui Road (Near Nnamdi Azikiwe Stadium), Enugu State.</p>
+                <p class="desc">Our primary headquarters coordinating core dispatch operations, regional waybills, customer support, and inter-city runs.</p>
+                <div class="hours"><i class="far fa-clock"></i> Mon - Sat: 8:00 AM - 6:00 PM</div>
+            </div>
+
+            <!-- Umuahia Extension -->
+            <div class="office-card">
+                <div class="card-tag secondary">Regional Extension</div>
+                <h3>Umuahia Extension</h3>
+                <p class="address"><i class="fas fa-location-dot"></i> Ikot Ekpene Road &amp; Lodu Road Axis, Umuahia, Abia State.</p>
+                <p class="desc">Active extension handling local town runs, errands, marketplace pickups, and regional transfers across Umuahia and surrounding routes.</p>
+                <div class="hours"><i class="far fa-clock"></i> Mon - Sat: 8:00 AM - 6:00 PM</div>
+            </div>
+
+            <!-- UNN Extension -->
+            <div class="office-card">
+                <div class="card-tag secondary">Campus Extension</div>
+                <h3>UNN Extension</h3>
+                <p class="address"><i class="fas fa-location-dot"></i> University of Nigeria, Nsukka (UNN) Corridor, Enugu State.</p>
+                <p class="desc">Dedicated extension supporting campus deliveries, student errands, parcel pickups, and dispatch connections around UNN and Nsukka.</p>
+                <div class="hours"><i class="far fa-clock"></i> Mon - Sat: 8:30 AM - 5:30 PM</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple State Coverage Overview -->
+    <section class="coverage-breakdown animate-on-scroll">
+        <div class="section-title">
+            <span class="section-tag">CAPABILITY</span>
+            <h2>State Coverage Details</h2>
+            <p>How we handle deliveries across different regions.</p>
+        </div>
+
+        <div class="coverage-grid">
+            <div class="coverage-card">
+                <div class="icon-box"><i class="fas fa-motorcycle"></i></div>
+                <h3>Enugu State (HQ &amp; UNN Extension)</h3>
+                <p>Core headquarters operations in <strong>Enugu State</strong> paired with our <strong>UNN extension</strong> for rapid local dispatch, waybill handling, and campus/town errands.</p>
+            </div>
+
+            <div class="coverage-card">
+                <div class="icon-box"><i class="fas fa-truck-ramp-box"></i></div>
+                <h3>Umuahia Extension</h3>
+                <p>Active extension in <strong>Umuahia</strong> (including Umudike and Lodu routes) handling daily runs, pickups, and smooth links with Enugu and UNN.</p>
+            </div>
+
+            <div class="coverage-card">
+                <div class="icon-box"><i class="fas fa-boxes-packing"></i></div>
+                <h3>Interstate Routes</h3>
+                <p>Regular scheduled waybills connecting to major commercial cities including <strong>Port Harcourt, Owerri, Asaba, Lagos, and Abuja</strong> via verified partners.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Standard Footer (Aligned & Overflow Fixed) -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column brand-col">
+                <a href="index.html" class="logo">ZenithRun</a>
+                <p>Moving Everything, Mastering Every Run. Headquartered in Enugu State with extensions in Umuahia and UNN.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/2347240392354" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="about-us.html#contact" aria-label="Contact"><i class="fas fa-envelope"></i></a>
+                    <a href="booking.html" aria-label="Book a Run"><i class="fas fa-motorcycle"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about-us.html">About Us</a>
+                <a href="coverage.html">Network Coverage</a>
+                <a href="tracking.html">Track a Package</a>
+                <a href="about-us.html#contact">Contact</a>
+            </div>
+
+            <!-- Non-link static service items -->
+            <div class="footer-column">
+                <h4>Our Services</h4>
+                <span class="static-list-item">Hyper-Local Errands</span>
+                <span class="static-list-item">Interstate Waybills</span>
+                <span class="static-list-item">E-Commerce Logistics</span>
+                <span class="static-list-item">Food &amp; Fragile Delivery</span>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contact &amp; Legal</h4>
+                <a href="mailto:creativemindeex@gmail.com"><i class="fas fa-envelope"></i> creativemindeex@gmail.com</a>
+                <a href="tel:+2347240392354"><i class="fas fa-phone"></i> +234 724 039 2354</a>
+                <a href="terms-condition.html">Terms of Service</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 ZenithRun Logistics &amp; Errand Services. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        const API_BASE = 'https://zenithrun-backend.onrender.com';
+
+        // Mobile Navigation Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        const icon = menuToggle.querySelector('i');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        });
+
+        // Scroll Animation
+        const scrollElements = document.querySelectorAll('.animate-on-scroll');
+        const elementInView = (el, dividend = 1.15) => {
+            const elementTop = el.getBoundingClientRect().top;
+            return (elementTop <= (window.innerHeight || document.documentElement.clientHeight) / dividend);
+        };
+        const handleScrollAnimation = () => {
+            scrollElements.forEach((el) => {
+                if (elementInView(el, 1.1)) {
+                    el.classList.add('scrolled');
+                }
+            });
+        };
+        window.addEventListener('scroll', handleScrollAnimation);
+        window.onload = handleScrollAnimation;
+    </script>
+</body>
+</html>

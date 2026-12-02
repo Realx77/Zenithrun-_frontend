@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ZenithRun Logistics</title>
+
+    <!-- Link to your existing CSS file -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- FontAwesome 6.5.1 for All Brand Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        /* Hide Hamburger Icon on Desktop */
+        .mobile-menu-toggle {
+            display: none !important;
+        }
+
+        @media (max-width: 850px) {
+            .mobile-menu-toggle {
+                display: block !important;
+            }
+        }
+
+        /* Page Layout & Header */
+        .about-header {
+            text-align: center;
+            padding: 160px 2rem 50px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Brand Motto Style (Matches the ZenithRun Logo Font Exactly) */
+        .slant-motto {
+            font-family: var(--font-logo), 'Pacifico', cursive;
+            font-style: normal;
+            font-weight: 400;
+            font-size: 2.2rem;
+            color: var(--cyan-glow);
+            text-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
+            margin: 1.2rem 0;
+            line-height: 1.4;
+        }
+
+        .about-header p.subtext {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Our Story Section */
+        .story-section {
+            max-width: 1200px;
+            margin: 0 auto 5rem;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .story-image {
+            background: rgba(34, 211, 238, 0.04);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            height: 380px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: var(--cyan-glow);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .story-content h2 {
+            font-size: 2rem;
+            margin-bottom: 1.2rem;
+            color: var(--text-main);
+        }
+
+        .story-content p {
+            color: var(--text-muted);
+            margin-bottom: 1.2rem;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            max-width: 1200px;
+            margin: 0 auto 5rem;
+            padding: 4rem 2rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            scroll-margin-top: 90px;
+        }
+
+        .contact-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .contact-header h2 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.4fr;
+            gap: 3.5rem;
+        }
+
+        /* Contact Cards */
+        .contact-info-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .info-card {
+            background: rgba(2, 6, 23, 0.6);
+            border: 1px solid var(--border-color);
+            padding: 1.25rem 1.5rem;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+        }
+
+        .info-card:hover {
+            border-color: var(--cyan-glow);
+            transform: translateX(5px);
+        }
+
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(34, 211, 238, 0.1);
+            color: var(--cyan-glow);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .info-text h4 {
+            font-size: 0.95rem;
+            margin-bottom: 0.15rem;
+            color: var(--text-main);
+        }
+
+        .info-text p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        /* Social Media Buttons */
+        .social-links {
+            margin-top: 0.8rem;
+            display: flex;
+            gap: 0.85rem;
+        }
+
+        .social-btn {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: rgba(2, 6, 23, 0.8);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-btn:hover {
+            background: var(--cyan-glow);
+            color: #000;
+            border-color: var(--cyan-glow);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(34, 211, 238, 0.25);
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: rgba(2, 6, 23, 0.6);
+            padding: 2.2rem;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.4rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-main);
+            font-family: var(--font-main);
+            font-size: 0.92rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--cyan-glow);
+            background: rgba(34, 211, 238, 0.02);
+        }
+
+        textarea.form-control {
+            height: 140px;
+            resize: vertical;
+        }
+
+        .contact-feedback {
+            margin-top: 0.9rem;
+            font-size: 0.88rem;
+            color: var(--cyan-glow);
+            min-height: 1.2rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 850px) {
+            .story-section, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .story-image {
+                height: 250px;
+                order: -1;
+            }
+            .about-header {
+                padding: 120px 1.5rem 30px;
+            }
+            .about-header h1 {
+                font-size: 2.2rem;
+            }
+            .slant-motto {
+                font-size: 1.7rem;
+            }
+            .contact-form {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar (Exact Match to Homepage) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ZenithRun</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="service.html">Services</a>
+                <a href="about-us.html" class="active">About</a>
+                <a href="coverage.html">Coverage</a>
+                <a href="tracking.html">Track Order</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="login-link">Login</a>
+                <a href="get-started.html" class="btn-primary">Get Started</a>
+            </div>
+            <i class="fa-solid fa-bars mobile-menu-toggle"></i>
+        </div>
+    </nav>
+
+    <!-- About Header with Logo-Style Cursive Motto -->
+    <header class="about-header">
+        <span class="tagline">
+            <span class="pulse-dot"></span> Get to Know ZenithRun
+        </span>
+        <h1 class="text-gradient">Fast, Reliable &amp; Modern Logistics</h1>
+
+        <!-- Cursive Motto in exact logo font style -->
+        <p class="slant-motto">"Moving the world, one parcel at a time."</p>
+
+        <p class="subtext">At ZenithRun Logistics, we bridge the gap between businesses, individuals, and their essential goods with unmatched efficiency—headquartered in Enugu State, with extensions in Umuahia and UNN.</p>
+    </header>
+
+    <!-- Our Story Section -->
+    <section class="story-section">
+        <div class="story-content">
+            <h2>Built for Speed, Trust &amp; Safety</h2>
+            <p>ZenithRun was established to transform traditional deliveries into a seamless, modern experience. Operating out of Enugu State with active extensions in Umuahia and UNN, we leverage local routing expertise and smart tracking to ensure every package arrives safely and on schedule.</p>
+            <p>Whether it’s urgent door-to-door errands, business e-commerce fulfillment, or long-distance haulage, our commitment remains the same: complete reliability from pickup to drop-off.</p>
+            <a href="#contact" class="btn-outline" style="margin-top: 0.5rem;">Contact Support <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+        <div class="story-image">
+            <i class="fa-solid fa-truck-fast"></i>
+        </div>
+    </section>
+
+    <!-- Integrated Contact Us Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-header">
+            <span class="section-tag">REACH OUT TO US</span>
+            <h2>We're Ready to Help</h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Have questions about a shipment or want to discuss a business partnership?</p>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Left Side: Contact Cards -->
+            <div class="contact-info-wrap">
+
+                <!-- Email Clickable Card -->
+                <a href="mailto:creativemindeex@gmail.com" class="info-card">
+                    <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="info-text">
+                        <h4>Email Us</h4>
+                        <p>creativemindeex@gmail.com</p>
+                    </div>
+                </a>
+
+                <!-- Phone Clickable Card -->
+                <a href="tel:+2347240392354" class="info-card">
+                    <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="info-text">
+                        <h4>Call Dispatch</h4>
+                        <p>+234 724 039 2354</p>
+                    </div>
+                </a>
+
+                <!-- WhatsApp Clickable Card -->
+                <a href="https://wa.me/2347240392354?text=Hello%20ZenithRun%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer" class="info-card">
+                    <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="info-text">
+                        <h4>WhatsApp Direct</h4>
+                        <p>Send a DM</p>
+                    </div>
+                </a>
+
+                <!-- Standard Non-Clickable Card for Location -->
+                <div class="info-card" style="cursor: default;">
+                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="info-text">
+                        <h4>Headquarters &amp; Extensions</h4>
+                        <p>Enugu State (HQ) · Umuahia &amp; UNN Extensions</p>
+                    </div>
+                </div>
+
+                <!-- Social Media Buttons -->
+                <div style="margin-top: 0.8rem;">
+                    <h4 style="margin-bottom: 0.8rem; font-size: 0.88rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Official Channels</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-btn" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-btn" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-btn" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Interactive Form -->
+            <div class="contact-form">
+                <h3 style="font-family: 'Pacifico', cursive; font-size: 2.4rem; color: var(--cyan-glow); text-align: center; margin-bottom: 0.8rem; font-weight: 400;">Get in Touch</h3>
+
+                <p style="text-align: center; color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.8rem; line-height: 1.6;">
+                    Need help with a delivery or want to request a custom run? Send us a message and our support team will respond right away.
+                </p>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="name@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="trackingId">Tracking ID (Optional)</label>
+                        <input type="text" id="trackingId" class="form-control" placeholder="e.g. ZNR-12345678 (If inquiring about a parcel)">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" class="form-control" placeholder="Parcel Inquiry, Business Deal, etc." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" class="form-control" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="width: 100%;">Send Message <i class="fa-solid fa-paper-plane" style="margin-left: 6px;"></i></button>
+                    <div id="contactFeedback" class="contact-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">ZenithRun</a>
+                <p>Moving what matters, when it matters.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about-us.html">About Us</a>
+                <a href="service.html">Services</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-condition.html">Terms of Service</a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 ZenithRun Logistics. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const WHATSAPP_DISPATCH_NUMBER = '2347240392354';
+        const API_BASE = 'https://zenithrun-backend.onrender.com';
+
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function () {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const feedback = document.getElementById('contactFeedback');
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const trackingId = document.getElementById('trackingId').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            const lines = [
+                '*ZENITHRUN CONTACT INQUIRY*',
+                '',
+                `*Name:* ${name}`,
+                `*Email:* ${email}`,
+                `*Subject:* ${subject}`
+            ];
+
+            if (trackingId) {
+                lines.push(`*Tracking ID:* ${trackingId}`);
+            }
+
+            lines.push('', `*Message:* ${message}`);
+            const formattedText = lines.join('\n');
+            let whatsappUrl = `https://wa.me/${WHATSAPP_DISPATCH_NUMBER}?text=${encodeURIComponent(formattedText)}`;
+
+            try {
+                const res = await fetch(`${API_BASE}/api/whatsapp/link`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        to: WHATSAPP_DISPATCH_NUMBER,
+                        message: formattedText
+                    })
+                });
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data && data.whatsappUrl) {
+                        whatsappUrl = data.whatsappUrl;
+                    }
+                }
+            } catch (_) {
+                // Fallback to direct https://wa.me link if offline
+            }
+
+            feedback.textContent = 'Opening WhatsApp with your message...';
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
